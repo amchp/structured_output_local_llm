@@ -1,0 +1,10 @@
+# created by virtualenv automatically
+.ipynb_checkpoints
+bin
+etc
+lib
+share
+AGENTS.md
+pyvenv.cfg
+CACHEDIR.TAG
+.env
